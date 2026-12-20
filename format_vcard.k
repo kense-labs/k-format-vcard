@@ -1,7 +1,7 @@
 namespace format_vcard;
 
 import std;
-import .internal.core;
+import .internal.format_vcard_core;
 
 struct Contact {
     version: u8[..7]  = "",
@@ -22,7 +22,7 @@ fn parse_contact(src: const u8[:], out: Contact&) -> i64 {
     var saw_begin = false;
     var saw_end = false;
     for raw in split(src, '\n') {
-        let line = core::strip_cr(raw);
+        let line = format_vcard_core::strip_cr(raw);
         if line.len == 0 {
             continue;
         }

@@ -1,4 +1,4 @@
-namespace core;
+namespace format_vcard_core;
 
 import std;
 
