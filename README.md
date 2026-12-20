@@ -1,6 +1,6 @@
 # k-format-vcard
 
-K0352 · 联系人交换 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0352 · 联系人交换 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 RFC 6350 vCard 联系人解析，强制校验 BEGIN:VCARD / END:VCARD 包裹、VERSION (3.0/4.0) 与必填 FN 字段，提取 EMAIL/TEL。
 
@@ -11,7 +11,7 @@ RFC 6350 vCard 联系人解析，强制校验 BEGIN:VCARD / END:VCARD 包裹、V
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import format_vcard;`：
 
 ```sh
-k add kense-labs/k-format-vcard --version "^0.1.0"
+k add kense-labs/k-format-vcard --version "^0.1.1"
 k lock
 k audit
 ```
