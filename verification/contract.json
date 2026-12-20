@@ -1,0 +1,8 @@
+{
+  "scope": "RFC 6350 vCard 联系人解析，强制校验 BEGIN:VCARD / END:VCARD 包裹、VERSION (3.0/4.0) 与必填 FN 字段，提取 EMAIL/TEL。",
+  "domain": "覆盖起止标记、版本号、必填 FN 缺失与可选 EMAIL 共 32 组样本。",
+  "mutant": [
+    "if !next.has_fn {",
+    "if !next.has_fn && false {"
+  ]
+}
