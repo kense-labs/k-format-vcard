@@ -8,3 +8,14 @@ inline fn strip_cr(s: const u8[:]) -> const u8[:] {
     }
     return s;
 }
+
+inline fn find_byte(s: const u8[:], start: i64, end: i64, target: u8) -> i64 {
+    var i = start;
+    while i < end {
+        if s[i] == target {
+            return i;
+        }
+        i += 1;
+    }
+    return -1;
+}

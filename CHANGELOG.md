@@ -2,6 +2,13 @@
 
 All notable changes to `k-format-vcard` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.2.0] - 2026-12-22
+
+### Added
+- `format_contact(c, out)`: serialize a `Contact` to a vCard 3.0/4.0 string.
+- `get_property(src, prop_name, out)`: extract any vCard property value (supporting `;` parameters).
+- `count_contacts(src)`: count `BEGIN:VCARD`..`END:VCARD` blocks in a vCard stream.
+
 ## [0.1.3] - 2026-12-21
 
 ### Performance & Verification

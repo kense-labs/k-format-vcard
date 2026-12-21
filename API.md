@@ -3,8 +3,11 @@
 建议导入名为 `format_vcard`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-parse_contact(input, options) -> Result
-vcard_diagnostic(error) -> Diagnostic
+parse_contact(src, out) -> i64
+format_contact(c, out) -> i64
+get_property(src, prop_name, out) -> bool
+count_contacts(src) -> i64
+vcard_diagnostic(rc) -> const u8[:]
 ```
 
 | 契约 | 含义 |

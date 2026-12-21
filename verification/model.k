@@ -29,4 +29,17 @@ fn main() {
             }
         }
     }
+
+    var c2 = format_vcard::Contact { version: "4.0", fn_name: "Ada", email: "a@b.c", has_fn: true };
+    var buf: u8[..255] = "";
+    let rcf = format_vcard::format_contact(c2, buf);
+    var rt = format_vcard::Contact { .. };
+    let rcp = format_vcard::parse_contact(buf[..], rt);
+    law(idx, true, rcf == 0 && rcp == 0, rt.fn_name[..] == "Ada" && rt.email[..] == "a@b.c");
+    idx += 1;
+
+    var prop: u8[..127] = "";
+    let ok_p = format_vcard::get_property("BEGIN:VCARD\nTEL;TYPE=cell:123\nEND:VCARD\nBEGIN:VCARD\nFN:X\nEND:VCARD", "TEL", prop);
+    let cnt = format_vcard::count_contacts("BEGIN:VCARD\nEND:VCARD\nBEGIN:VCARD\nEND:VCARD");
+    law(idx, true, ok_p, prop[..] == "123" && cnt == 2);
 }
