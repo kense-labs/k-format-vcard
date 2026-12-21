@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `17fca8698a5f47a52964f0d1f39fa2f61122d387`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `4c081300bf85a09f786db11f94332cc0bd9950e7`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为RFC 6350 vCard 联系人解析，强制校验 BEGIN:VCARD / END:VCARD 包裹、VERSION (3.0/4.0) 与必填 FN 字段，提取 EMAIL/TEL。
 - [独立判据及枚举](model.k) 生成 24 个观察值，期望为真的有 4 个，为假的有 20 个。
 - 输入边界为覆盖起止标记、版本号、必填 FN 缺失与可选 EMAIL 共 32 组样本。
