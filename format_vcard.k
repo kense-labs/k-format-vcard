@@ -10,7 +10,7 @@ struct Contact {
     has_fn:  bool     = false,
 }
 
-fn vcard_diagnostic(rc: i64) -> const u8[:] {
+inline fn vcard_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "missing_begin_or_end"; }
     if rc == 2 { return "unsupported_version"; }
